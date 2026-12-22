@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FIEECEC\\Documents\\04_PracticaTreeView\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BDEF3E3-A855-4728-B9D8-9A541B334846}|PracticaTreeView\\PracticaTreeView.csproj|c:\\users\\fieecec\\documents\\04_practicatreeview\\practicatreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BDEF3E3-A855-4728-B9D8-9A541B334846}|PracticaTreeView\\PracticaTreeView.csproj|solutionrelative:practicatreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BDEF3E3-A855-4728-B9D8-9A541B334846}|PracticaTreeView\\PracticaTreeView.csproj|c:\\users\\fieecec\\documents\\04_practicatreeview\\practicatreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3BDEF3E3-A855-4728-B9D8-9A541B334846}|PracticaTreeView\\PracticaTreeView.csproj|solutionrelative:practicatreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\FIEECEC\\Documents\\04_PracticaTreeView\\PracticaTreeView\\Form1.cs",
+              "RelativeDocumentMoniker": "PracticaTreeView\\Form1.cs",
+              "ToolTip": "C:\\Users\\FIEECEC\\Documents\\04_PracticaTreeView\\PracticaTreeView\\Form1.cs",
+              "RelativeToolTip": "PracticaTreeView\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:56:05.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\FIEECEC\\Documents\\04_PracticaTreeView\\PracticaTreeView\\Form1.cs",
+              "RelativeDocumentMoniker": "PracticaTreeView\\Form1.cs",
+              "ToolTip": "C:\\Users\\FIEECEC\\Documents\\04_PracticaTreeView\\PracticaTreeView\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PracticaTreeView\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:56:03.636Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

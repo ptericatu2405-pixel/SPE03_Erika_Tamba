@@ -1,0 +1,16 @@
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\bin\Debug\net10.0-windows\PracticaTreeView.exe
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\bin\Debug\net10.0-windows\PracticaTreeView.deps.json
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\bin\Debug\net10.0-windows\PracticaTreeView.runtimeconfig.json
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\bin\Debug\net10.0-windows\PracticaTreeView.dll
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\bin\Debug\net10.0-windows\PracticaTreeView.pdb
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.Form1.resources
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.csproj.GenerateResource.cache
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.AssemblyInfoInputs.cache
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.AssemblyInfo.cs
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.csproj.CoreCompileInputs.cache
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.dll
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\refint\PracticaTreeView.dll
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.pdb
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\PracticaTreeView.genruntimeconfig.cache
+C:\Users\FIEECEC\Documents\04_PracticaTreeView\PracticaTreeView\obj\Debug\net10.0-windows\ref\PracticaTreeView.dll
